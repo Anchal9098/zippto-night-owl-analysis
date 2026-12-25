@@ -1,0 +1,13 @@
+Q,metric,value
+1,Delivered orders (16w),316981
+2,Net GMV by city since launch (INR),"{'Bengaluru': 32119888.75, 'Mumbai': 29161024.59, 'Gurugram': 17013914.02, 'Hyderabad': 16812980.89}"
+3,Night share since launch (%),16.89
+4,AOV - Day / Night (INR),"{False: 575.3, True: 475.08}"
+5,On-time % - Day / Night,"{False: 66.58, True: 80.31}"
+6,CM/order - Day / Night (INR),"{False: 97.17, True: -21.52}"
+7,Most negative CM city (night),Hyderabad
+8,Night repeat rate >=2 orders (%),85.72
+9,Refund rate % - Day / Night,"{False: 1.66, True: 3.71}"
+10,Exact duplicate rows removed,1133
+11,Raw UTC timestamp rows,100897
+12,Night orders/user (ctrl vs free) & lift %,0.6501 vs 0.7467 (14.85%)

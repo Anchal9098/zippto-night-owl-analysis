@@ -1,0 +1,6 @@
+step,rows,note
+0_raw_orders,340249,Initial load
+1_drop_exact_dupes,339116,Removed 1133 exact duplicates
+2_drop_test_orders,338205,Removed 911 test orders
+3_dedup_order_id,335647,Removed 2558 duplicate order_id rows
+4_delivered_orders,316981,Cleaned delivered orders
